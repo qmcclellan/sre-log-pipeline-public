@@ -1,0 +1,9 @@
+{"traceId":"t-before","service":"argus","timestamp":"2026-06-19T17:06:45Z"}
+{"traceId":"t-at-start","service":"argus","timestamp":"2026-06-19T17:06:46Z"}
+{"traceId":"t-inside","service":"argus","timestamp":"2026-06-19T17:30:00Z"}
+{"traceId":"t-at-end","service":"argus","timestamp":"2026-06-19T18:13:41Z"}
+{"traceId":"t-after","service":"argus","timestamp":"2026-06-19T18:13:42Z"}
+{"traceId":"t-missing","service":"argus"}
+{"traceId":"t-malformed","service":"argus","timestamp":"not-a-date"}
+{"traceId":"t-naive","service":"argus","timestamp":"2026-06-19T17:30:00"}
+{"traceId":"t-offset","service":"argus","timestamp":"2026-06-19T13:06:46-04:00"}

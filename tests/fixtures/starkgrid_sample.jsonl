@@ -1,0 +1,4 @@
+{"runId":"control-870-post-pr354-20260619T170418Z","digPlateId":"DIG-1E5AEB02","service":"argus","stage":"ARGUS_EXTRACT","failureCode":"ATLAS_IO_FAILURE","failureAction":"DLQ","traceId":"DIG-1E5AEB02::15658d1aaa98::xlsx::sheet:0:SORTED_BY_SALE_TYPE","sourcePath":"xlsx-order-guides/example.xlsx","sourceType":"XLSX","finalKafkaLag":0,"inputMutationDetected":true,"changedInputCount":3,"manifestCollisionCount":0}
+{"runId":"control-870-post-pr354-20260619T170418Z","digPlateId":"DIG-1E5AEB02","service":"argus","stage":"ARGUS_EXTRACT","traceId":"DIG-1E5AEB02::15658d1aaa98::xlsx::sheet:1:SORTED_BY_SALE_TYPE","sourcePath":"xlsx-order-guides/example.xlsx","sourceType":"XLSX","finalKafkaLag":0,"inputMutationDetected":false,"changedInputCount":0,"manifestCollisionCount":0}
+{"runId":"control-870-post-pr354-20260619T170418Z","service":"argus","stage":"ARGUS_EXTRACT","status":"ok"}
+not-valid-json

@@ -1,0 +1,9 @@
+[project]
+name = "sre-log-pipeline"
+version = "0.2.0"
+description = "A small SRE-style log ingestion pipeline."
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

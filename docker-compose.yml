@@ -1,0 +1,5 @@
+services:
+  sre-log-pipeline:
+    build: .
+    container_name: sre-log-pipeline
+    command: python -m src.sre_log_pipeline.main

@@ -1,0 +1,22 @@
+# Runs the test suite on pushes and pull requests to main.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  tests:
+    name: Test suite — Python 3.12
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the test dependency
+        run: python3 -m pip install pytest
+      - name: Run the tests
+        run: python3 -m pytest -q
